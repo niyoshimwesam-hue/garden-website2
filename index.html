@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gardens - Premium gardening subscription boxes for beginners and enthusiasts across Europe, Asia, Africa, and New Zealand.">
+    <title>Gardens | Grow Your Passion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/logo-icon.png" type="image/png">
+</head>
+<body>
+    <!-- Skip Navigation for Accessibility -->
+    <a href="#main-content" class="skip-nav">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <a href="index.html" class="logo" aria-label="Gardens Home">
+                    <i class="fas fa-leaf"></i>
+                    <span>Gardens</span>
+                    
+                </a>
+                
+                <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+
+                <ul class="nav-menu" role="menubar">
+                    <li role="none"><a href="#home" class="nav-link active" role="menuitem" aria-current="page">Home</a></li>
+                    <li role="none"><a href="#boxes" class="nav-link" role="menuitem">Our Boxes</a></li>
+                    <li role="none"><a href="#activities" class="nav-link" role="menuitem">Activities</a></li>
+                    <li role="none"><a href="#testimonials" class="nav-link" role="menuitem">Testimonials</a></li>
+                    <li role="none"><a href="#faq" class="nav-link" role="menuitem">FAQ</a></li>
+                    <li role="none"><a href="#contact" class="nav-link cta-nav" role="menuitem">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Slider Section -->
+        <section id="home" class="hero-slider" aria-labelledby="hero-title">
+            <div class="slider-container">
+                <div class="slide active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+                    <div class="slide-content">
+                        <h1 id="hero-title" class="slide-title">Grow Your Garden, Nourish Your Soul</h1>
+                        <p class="slide-text">Premium subscription boxes delivered to your door across Europe, Asia, Africa & New Zealand</p>
+                        <a href="#boxes" class="btn btn-primary">Explore Boxes</a>
+                    </div>
+                </div>
+                
+                <div class="slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Join Our Growing Community</h2>
+                        <p class="slide-text">Monthly activities, expert talks, and photographic competitions</p>
+                        <a href="#activities" class="btn btn-secondary">View Activities</a>
+                    </div>
+                </div>
+                
+                <div class="slide" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1464454709131-ffd692591ee5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+                    <div class="slide-content">
+                        <h2 class="slide-title">Sustainable Gardening Made Easy</h2>
+                        <p class="slide-text">Reduce food waste with our wonky vegetable boxes</p>
+                        <a href="#boxes" class="btn btn-accent">Discover Oddbox</a>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn prev" aria-label="Previous slide">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn next" aria-label="Next slide">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="slider-dots">
+                    <button class="dot active" aria-label="Go to slide 1"></button>
+                    <button class="dot" aria-label="Go to slide 2"></button>
+                    <button class="dot" aria-label="Go to slide 3"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscription Boxes -->
+        <section id="boxes" class="section-boxes" aria-labelledby="boxes-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="boxes-title" class="section-title">Our Subscription Boxes</h2>
+                    <p class="section-subtitle">Perfect for every gardener, from beginner to expert</p>
+                </div>
+                
+                <div class="boxes-content">
+                    <div class="boxes-intro">
+                        <div class="intro-text">
+                            <h3>Why Choose Gardens?</h3>
+                            <p>Each box is carefully curated by our expert horticulturists to provide you with everything needed for successful gardening. We source sustainable, high-quality products and provide detailed guidance.</p>
+                            <ul class="feature-list">
+                                <li><i class="fas fa-seedling"></i> Organic & sustainable products</li>
+                                <li><i class="fas fa-globe-europe"></i> Available in Europe, Asia, Africa & NZ</li>
+                                <li><i class="fas fa-shipping-fast"></i> Free delivery on all subscriptions</li>
+                                <li><i class="fas fa-headset"></i> Dedicated gardening support</li>
+                            </ul>
+                        </div>
+                        <div class="intro-image">
+                            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Beautiful garden with various plants" loading="lazy">
+                        </div>
+                    </div>
+                    
+                    <div class="boxes-grid">
+                        <!-- Oddbox -->
+                        <div class="box-card" data-category="sustainable">
+                            <div class="box-image">
+                                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Assortment of fresh, imperfect vegetables" loading="lazy">
+                                <div class="box-badge">Most Popular</div>
+                            </div>
+                            <div class="box-content">
+                                <h3 class="box-title">Oddbox</h3>
+                                <p class="box-tagline">Fight food waste with wonky vegetables</p>
+                                <p class="box-description">Weekly deliveries of perfectly imperfect vegetables rejected by supermarkets. Includes seasonal produce, recipe blog, and vegetable seeds.</p>
+                                <div class="box-features">
+                                    <span class="feature-tag"><i class="fas fa-calendar-week"></i> Weekly</span>
+                                    <span class="feature-tag"><i class="fas fa-recycle"></i> Sustainable</span>
+                                    <span class="feature-tag"><i class="fas fa-utensils"></i> Recipes</span>
+                                </div>
+                                <a href="#contact" class="btn btn-outline">Enquire Now</a>
+                            </div>
+                        </div>
+
+                        <!-- Flourish -->
+                        <div class="box-card" data-category="premium">
+                            <div class="box-image">
+                                <img src="https://images.unsplash.com/photo-1598880940080-ff9a29891b85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gardening tools and seed packets" loading="lazy">
+                                <div class="box-badge">Premium</div>
+                            </div>
+                            <div class="box-content">
+                                <h3 class="box-title">Flourish</h3>
+                                <p class="box-tagline">Everything for the dedicated gardener</p>
+                                <p class="box-description">Four seasonal boxes per year with premium seeds, seed trays, watering can, and handmade cruelty-free soap.</p>
+                                <div class="box-features">
+                                    <span class="feature-tag"><i class="fas fa-snowflake"></i> Seasonal</span>
+                                    <span class="feature-tag"><i class="fas fa-tools"></i> Tools Included</span>
+                                    <span class="feature-tag"><i class="fas fa-seedling"></i> Premium Seeds</span>
+                                </div>
+                                <a href="#contact" class="btn btn-outline">Enquire Now</a>
+                            </div>
+                        </div>
+
+                        <!-- Cottage -->
+                        <div class="box-card" data-category="monthly">
+                            <div class="box-image">
+                                <img src="https://images.unsplash.com/photo-1517191434949-5e90cd67d2b6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wildflowers in a cottage garden" loading="lazy">
+                                <div class="box-badge">Monthly</div>
+                            </div>
+                            <div class="box-content">
+                                <h3 class="box-title">Cottage</h3>
+                                <p class="box-tagline">Create your wildflower paradise</p>
+                                <p class="box-description">Monthly delivery of wildflower seeds, educational fact cards, seed markers, and twine for your cottage garden.</p>
+                                <div class="box-features">
+                                    <span class="feature-tag"><i class="fas fa-calendar-alt"></i> Monthly</span>
+                                    <span class="feature-tag"><i class="fas fa-book"></i> Educational</span>
+                                    <span class="feature-tag"><i class="fas fa-flower"></i> Wildflowers</span>
+                                </div>
+                                <a href="#contact" class="btn btn-outline">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="custom-box-cta">
+                        <div class="custom-content">
+                            <h3><i class="fas fa-gift"></i> Custom Corporate Boxes</h3>
+                            <p>Looking for unique corporate gifts or bulk subscriptions? Contact us to create custom gardening boxes tailored to your needs.</p>
+                            <a href="#contact" class="btn btn-accent">Request Custom Box</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities" class="section-activities" aria-labelledby="activities-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="activities-title" class="section-title">Community Activities</h2>
+                    <p class="section-subtitle">Join, learn, and grow with our gardening community</p>
+                </div>
+                
+                <div class="activities-grid">
+                    <div class="activity-card">
+                        <div class="activity-icon">
+                            <i class="fas fa-door-open"></i>
+                        </div>
+                        <h3>Open Gardens</h3>
+                        <p>Visit our member gardens for inspiration and networking</p>
+                        <span class="activity-tag">Monthly Event</span>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3>Monthly Checklist</h3>
+                        <p>Never miss important gardening tasks with our curated guides</p>
+                        <span class="activity-tag">Digital Resource</span>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>Photo Competitions</h3>
+                        <p>Showcase your garden beauty and win exclusive prizes</p>
+                        <span class="activity-tag">Quarterly</span>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3>Expert Talks</h3>
+                        <p>Live online sessions with horticulture experts</p>
+                        <span class="activity-tag">Bi-weekly</span>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Plant Diary</h3>
+                        <p>Digital journal to track your gardening progress</p>
+                        <span class="activity-tag">Member Exclusive</span>
+                    </div>
+                    
+                    <div class="activity-card">
+                        <div class="activity-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Seasonal Surveys</h3>
+                        <p>Contribute to our gardening research and trends</p>
+                        <span class="activity-tag">Research</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="section-testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="testimonials-title" class="section-title">What Our Gardeners Say</h2>
+                    <p class="section-subtitle">Real stories from our growing community</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The Oddbox has transformed how I cook and reduced my food waste significantly. The recipes are fantastic! Thanks to the CEO=SIR NIYOSHIMWE SAM"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="c:\Users\USER\OneDrive\Documents\web\sam folder\samwebpic.jpg" alt="Sarah Johnson" loading="lazy">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Gardener for 2 years · Nairobi, Africa</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Flourish boxes are worth every penny. The tools are high quality and the seasonal guidance is invaluable.Thanks to the CEO Sir Niyoshimwe Sam"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Michael Chen" loading="lazy">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <p>Professional Gardener · Auckland, NZ</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"As a beginner, the Cottage box gave me the confidence to start. The fact cards are like having a personal tutor!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Emma Rodriguez" loading="lazy">
+                            <div class="author-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>Beginner Gardener · Barcelona, Europe</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section-faq" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Find answers to common questions about our service</p>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+                            Which regions do you deliver to?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq1" hidden>
+                            <p>We currently deliver to most countries in Europe, select countries in Asia, across Africa, and throughout New Zealand. During checkout, you can enter your address to confirm delivery availability in your area.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+                            How often will I receive my box?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq2" hidden>
+                            <p>It depends on your subscription: Oddbox is weekly, Flourish is quarterly (4 times a year), and Cottage is monthly. You can adjust or pause your subscription at any time through your account dashboard.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+                            What if I'm a complete beginner?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq3" hidden>
+                            <p>Perfect! Our boxes are designed for all skill levels. The Cottage box is especially beginner-friendly with detailed fact cards and simple instructions. We also offer online tutorials and community support.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq4">
+                            Can I cancel or modify my subscription?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq4" hidden>
+                            <p>Yes, you can modify, pause, or cancel your subscription at any time through your online account. There are no long-term contracts, and you can change your box type with 7 days' notice before the next delivery.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq5">
+                            Are your products sustainable and ethical?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq5" hidden>
+                            <p>Absolutely. We prioritize sustainable sourcing, reduce food waste (especially with Oddbox), use recyclable packaging, and ensure all products are ethically sourced. Our cruelty-free soap in the Flourish box is handmade by local artisans.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq6">
+                            How do I participate in community activities?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq6" hidden>
+                            <p>All subscribers gain automatic access to our online community platform where you can sign up for events, join discussions, and participate in competitions. Some activities may require separate registration due to space limitations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2 id="contact-title" class="section-title">Get In Touch</h2>
+                        <p class="contact-subtitle">Have questions? We're here to help you grow.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+250786543298">+250786543298</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:hello@gardens.com">hello@gardens.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-globe"></i>
+                                <div>
+                                    <h4>Regions Served</h4>
+                                    <p>Europe · Asia · Africa · New Zealand</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Response Time</h4>
+                                    <p>Within 24 hours on weekdays</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-contact">
+                            <p>Follow our gardening journey:</p>
+                            <div class="social-icons">
+                                <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://www.pinterest.com" target="_blank" rel="noopener" aria-label="Pinterest">
+                                    <i class="fab fa-pinterest-p"></i>
+                                </a>
+                                <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                                <a href="https://www.twitter.com" target="_blank" rel="noopener" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="enquiryForm" aria-label="Contact form">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="region">Region *</label>
+                                <select id="region" name="region" required aria-required="true">
+                                    <option value="">Select your region</option>
+                                    <option value="europe">Europe</option>
+                                    <option value="asia">Asia</option>
+                                    <option value="africa">Africa</option>
+                                    <option value="new-zealand">New Zealand</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="interest">Primary Interest</label>
+                                <select id="interest" name="interest">
+                                    <option value="">Select an option</option>
+                                    <option value="oddbox">Oddbox (Weekly Vegetables)</option>
+                                    <option value="flourish">Flourish (Premium Seasonal)</option>
+                                    <option value="cottage">Cottage (Monthly Wildflowers)</option>
+                                    <option value="corporate">Corporate/Custom Boxes</option>
+                                    <option value="activities">Community Activities</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message *</label>
+                                <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
+                            </div>
+                            
+                            <div class="form-footer">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i> Send Message
+                                </button>
+                                <p class="form-note">We'll respond within 24 hours</p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>Gardens</span>
+                    </a>
+                    <p class="footer-description">Bringing sustainable gardening to your doorstep since 2015. Growing communities across continents.</p>
+                    <div class="footer-newsletter">
+                        <p>Subscribe for gardening tips</p>
+                        <form class="newsletter-form" aria-label="Newsletter subscription">
+                            <input type="email" placeholder="Your email" aria-label="Email address">
+                            <button type="submit" class="btn-subscribe" aria-label="Subscribe">→</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Our Boxes</h4>
+                        <ul>
+                            <li><a href="#boxes">Oddbox</a></li>
+                            <li><a href="#boxes">Flourish</a></li>
+                            <li><a href="#boxes">Cottage</a></li>
+                            <li><a href="#contact">Custom Boxes</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Activities</h4>
+                        <ul>
+                            <li><a href="#activities">Open Gardens</a></li>
+                            <li><a href="#activities">Monthly Checklist</a></li>
+                            <li><a href="#activities">Photo Competitions</a></li>
+                            <li><a href="#activities">Expert Talks</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#">Sustainability</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                            <li><a href="#">Accessibility</a></li>
+                        </ul>
+                        
+                    </div>
+                    <div>
+                        <h5>CEO:Niyoshimwe Ruhumbya Sam</h5>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gardens. All rights reserved. Growing across Europe, Asia, Africa & New Zealand.</p>
+                <div class="footer-social">
+                    <span>Connect with us:</span>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.pinterest.com" target="_blank" rel="noopener" aria-label="Pinterest">
+                        <i class="fab fa-pinterest-p"></i>
+                    </a>
+                    <a href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
